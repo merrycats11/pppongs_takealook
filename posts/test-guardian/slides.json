@@ -3,7 +3,7 @@
     "brand": "",
     "handle": "@pppong_s_takealook"
   },
-  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요.\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop\n2. 경제: theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate\n3. 테크: theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning\n4. 과학: theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece\n5. 환경: theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget\n6. 연예: theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81\n\n※ The Guardian 기사를 바탕으로 직접 요약한 비상업적 개인 프로젝트입니다.",
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop\n2. 경제: theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate\n3. 테크: theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning\n4. 과학: theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece\n5. 환경: theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget\n6. 연예: theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
   "hashtags": [
     "해외뉴스",
     "뉴스요약",
@@ -11,12 +11,14 @@
     "오늘의뉴스",
     "카드뉴스",
     "가디언",
-    "TheGuardian"
+    "TheGuardian",
+    "Global",
+    "News"
   ],
   "slides": [
     {
       "type": "cover",
-      "tag": "12월 7일 (월) · 해외 뉴스",
+      "tag": "📰 12월 7일 (월) · 해외 뉴스",
       "title": "오늘의\n**해외 뉴스** 6",
       "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
     },
@@ -29,7 +31,8 @@
         "경찰, 당시 대응 재검토 예정",
         "시민단체 \"경계가 점 하나\""
       ],
-      "source": "출처: The Guardian · 12월 6일"
+      "source": "출처: The Guardian · 12월 6일",
+      "emoji": "🪧"
     },
     {
       "type": "body",
@@ -40,7 +43,8 @@
         "셀러브레이션 한 통 650g → 500g",
         "제조사 추산 인상 폭은 더 작아요"
       ],
-      "source": "출처: The Guardian · 12월 7일"
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🍫"
     },
     {
       "type": "body",
@@ -51,7 +55,8 @@
         "영국, 내년 G20 의장국으로 제안",
         "\"사람이 통제권을 지켜야\""
       ],
-      "source": "출처: The Guardian · 12월 5일"
+      "source": "출처: The Guardian · 12월 5일",
+      "emoji": "🤖"
     },
     {
       "type": "body",
@@ -62,7 +67,8 @@
         "그리스 테베 박물관에서 보관",
         "그리스, 파르테논 대리석 반환도 요구"
       ],
-      "source": "출처: The Guardian · 12월 5일"
+      "source": "출처: The Guardian · 12월 5일",
+      "emoji": "🏺"
     },
     {
       "type": "body",
@@ -73,7 +79,8 @@
         "시행 후 63만 대 넘게 설치",
         "25%만 줄여도 12만 가구 감소 추정"
       ],
-      "source": "출처: The Guardian · 12월 7일"
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🔋"
     },
     {
       "type": "body",
@@ -84,7 +91,8 @@
         "폴리스·듀란듀란 뮤직비디오 연출",
         "사인은 공개되지 않았어요"
       ],
-      "source": "출처: The Guardian · 12월 7일"
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🥁"
     }
   ]
 }

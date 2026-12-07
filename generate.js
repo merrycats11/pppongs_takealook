@@ -63,7 +63,7 @@ function buildData(slide, meta, idx, total) {
     data[k] = Array.isArray(v) ? v.map((item) => `<li><span>${rich(item)}</span></li>`).join("") : rich(v);
   }
   // 템플릿에서 쓰는 선택 필드 기본값
-  for (const k of ["tag", "subtitle", "kicker", "body", "bullets", "source", "button", "follow"]) data[k] ??= "";
+  for (const k of ["tag", "subtitle", "kicker", "emoji", "body", "bullets", "source", "button", "follow"]) data[k] ??= "";
   return data;
 }
 

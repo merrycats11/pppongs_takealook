@@ -23,6 +23,14 @@
     max-height: calc(80px * 1.25 * 3);  /* 최대 3줄 */
     flex: none;
   }
+  .title-row { display: flex; align-items: flex-start; gap: 24px; flex: none; }
+  .title-row .title { flex: 1; min-width: 0; }
+  .emoji {                     /* 내용에 맞는 이모지 1개 */
+    flex: none; width: 140px; height: 140px; border-radius: 36px;
+    background: #fff; box-shadow: 0 2px 0 rgba(22,101,52,0.08);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Noto Color Emoji"; font-size: 84px; line-height: 1;
+  }
   .title .hl { color: var(--orange); }
   .divider { width: 88px; height: 8px; background: var(--yellow); margin: 56px 0 48px; flex: none; }
   .body {
@@ -61,7 +69,10 @@
       <span class="page"><b>{{page}}</b> / {{total}}</span>
     </div>
     <div class="main">
-      <h2 class="title" data-fit="title">{{title}}</h2>
+      <div class="title-row">
+        <h2 class="title" data-fit="title">{{title}}</h2>
+        {{#emoji}}<div class="emoji">{{emoji}}</div>{{/emoji}}
+      </div>
       <div class="divider"></div>
       <p class="body" data-fit="body">{{body}}</p>
       {{#bullets}}<ul class="bullets" data-fit="bullets">{{bullets}}</ul>{{/bullets}}
