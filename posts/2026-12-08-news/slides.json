@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "brand": "",
+    "handle": "@pppong_s_takealook"
+  },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter\n2. 경제: theguardian.com/business/2026/dec/07/andy-burnham-thames-water-non-profit-firm-mutual-model\n3. 테크: theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks\n4. 과학: theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope\n5. 환경: theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics\n6. 연예: theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 8일 (화) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "벨기에 수감자,\n**딸과 옷 바꿔** 탈옥",
+      "body": "남편 살해로 징역 30년을 받은 벨기에 여성이 가족 면회 중 딸과 옷을 바꿔 입고 브뤼셀 교도소를 빠져나갔어요. 당국은 치밀하게 계획된 탈옥으로 보고 수사에 나섰습니다.",
+      "bullets": ["교도소에 남은 딸은 체포", "경찰, 수감자 행방 추적 중"],
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🚨"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "템스워터,\n**고객이 주인**인 회사로?",
+      "body": "영국 버넘 총리가 빚더미에 오른 최대 수도회사 템스워터를 고객이 소유하는 비영리 협동조합형 회사로 바꾸는 방안을 검토 중이에요. 공공 통제 공약의 첫 시험대로 꼽힙니다.",
+      "bullets": ["템스워터 부채 약 200억 파운드", "다음 주 10년 계획서 윤곽 공개"],
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "💧"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "테슬라·스페이스X\n**합병 협상 결렬**",
+      "body": "일론 머스크의 테슬라와 스페이스X가 합병 협상을 끝냈다고 테슬라가 공시했어요. 합병 회사의 가치 평가 등에서 합의하지 못했고, 테슬라 특별위원회도 해산됐습니다.",
+      "bullets": ["테슬라 주가 장중 11% 하락", "머스크는 두 회사 최대 주주"],
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🚀"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "로먼 우주망원경,\n**첫 사진** 공개",
+      "body": "NASA가 낸시 그레이스 로먼 우주망원경의 첫 이미지를 공개했어요. 넓은 시야와 적외선 관측으로 카리나 성운, 대마젤란은하, 우리은하 중심부의 별들을 담아냈습니다.",
+      "bullets": ["외계행성 10만 개 발견 기대", "허블보다 시야 100배 넓어요"],
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🔭"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "스코틀랜드 연어 양식,\n**활동가 출입 금지** 논란",
+      "body": "스코틀랜드 양식장 절반 이상을 가진 모위·바카프로스트가 병든 연어를 촬영해 온 동물권 활동가 2명의 양식장 출입을 법으로 막으려 해 '압박 전술'이란 비판을 받고 있어요.",
+      "bullets": ["양식 연어 3분의 1이 폐사", "연어 유기농 인증도 박탈"],
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🐟"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "골든글로브 후보 발표,\n**오디세이** 9개 최다",
+      "body": "크리스토퍼 놀란 감독의 '오디세이'가 작품상·감독상 등 골든글로브 9개 부문 후보에 올랐어요. '라 볼라 네그라'와 '디 인바이트'가 7개로 뒤를 이었고, 톰 크루즈도 후보에 올랐습니다.",
+      "bullets": ["오디세이 흥행 수입 18억 달러", "올리비아 콜먼 여우주연상 후보"],
+      "source": "출처: The Guardian · 12월 7일",
+      "emoji": "🏆"
+    }
+  ]
+}
