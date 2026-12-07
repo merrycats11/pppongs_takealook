@@ -1,0 +1,21 @@
+{
+  "brand": "",
+  "handle": "@pppong_s_takealook",
+  "ig_user_id": "17841405854425268",
+  "niche": "직장인 업무 효율·생산성 팁",
+  "audience": "20~30대 직장인",
+  "tone": "친근하지만 군더더기 없는 존댓말. 바로 따라 할 수 있는 구체적인 행동 위주",
+  "body_slides": 5,
+  "base_hashtags": [
+    "직장인",
+    "일잘러",
+    "업무팁"
+  ],
+  "avoid": [
+    "의료·법률·투자 조언, 검증할 수 없는 통계나 수치",
+    "특정 회사·인물·브랜드 언급과 비방",
+    "정치·종교·사회적 논쟁 주제",
+    "최근 1년 내 게시한 주제와 겹치는 내용 (history.json 참고)"
+  ],
+  "image_base_url": "https://raw.githubusercontent.com/<OWNER>/<REPO>/main"
+}

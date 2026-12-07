@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "brand": "",
+    "handle": "@pppong_s_takealook"
+  },
+  "caption": "이번 주 해외에서 많이 읽힌 뉴스 6가지를 분야별로 정리했어요.\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/06/police-cornwall-pro-palestine-protester-sign-full-stop\n2. 경제: theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate\n3. 테크: theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning\n4. 과학: theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece\n5. 환경: theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget\n6. 연예: theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81\n\n※ The Guardian 기사를 바탕으로 직접 요약한 비상업적 개인 프로젝트입니다.",
+  "hashtags": [
+    "해외뉴스",
+    "뉴스요약",
+    "세계뉴스",
+    "오늘의뉴스",
+    "카드뉴스",
+    "가디언",
+    "TheGuardian"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "12월 1주 · 해외 뉴스",
+      "title": "이번 주\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 분야별로 많이 읽힌 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "피켓에 **마침표** 하나,\n체포를 피하다",
+      "body": "영국 콘월 집회에서 경찰이 'I support Palestine Action' 피켓에 마침표를 넣으라고 권하는 영상이 퍼졌어요. 이 단체는 영국에서 테러 단체로 지정돼, 지지 표현만으로도 체포될 수 있습니다.",
+      "bullets": [
+        "경찰, 당시 대응 재검토 예정",
+        "시민단체 \"경계가 점 하나\""
+      ],
+      "source": "출처: The Guardian · 12월 6일"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "크리스마스 초콜릿,\n**양은 줄고 값은 2배**",
+      "body": "영국 연구기관 ECIU에 따르면 최근 5년간 셀러브레이션·로지스 초콜릿의 100g당 가격이 2배 넘게 올랐어요. 기후 위기로 카카오 가격이 2025년 초 사상 최고치까지 치솟은 영향입니다.",
+      "bullets": [
+        "셀러브레이션 한 통 650g → 500g",
+        "제조사 추산 인상 폭은 더 작아요"
+      ],
+      "source": "출처: The Guardian · 12월 7일"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "MI6 국장 \"AI에\n**치명적 위험**\" 경고",
+      "body": "영국 해외정보국 MI6 국장이 AI의 \"잠재적으로 치명적인 위험\"을 경고했어요. 러시아가 AI로 허위정보를 늘리는 '인지전'이 커질 거라며, 미국 빅테크·중국과 함께 AI를 관리하자고 제안했습니다.",
+      "bullets": [
+        "영국, 내년 G20 의장국으로 제안",
+        "\"사람이 통제권을 지켜야\""
+      ],
+      "source": "출처: The Guardian · 12월 5일"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "나치가 가져간 유물\n**8천여 점** 귀환",
+      "body": "1941년 나치 고고학자가 그리스 동굴에서 발굴해 간 석기시대 유물 8천여 점을 독일이 돌려줬어요. 사라진 줄 알았던 유물은 독일 박물관 재고 조사에서 발견됐고, 약 2만4천~4만2천 년 전 사람들의 흔적입니다.",
+      "bullets": [
+        "그리스 테베 박물관에서 보관",
+        "그리스, 파르테논 대리석 반환도 요구"
+      ],
+      "source": "출처: The Guardian · 12월 5일"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "호주 가정용 배터리\n보조금 **삭감 위기**",
+      "body": "호주 정부가 예산 절감을 위해 가정용 배터리 보조금 축소를 검토하고 있어요. 업계 분석에 따르면 보조금이 없어지면 최대 43만 가구가 전기료를 아낄 기회를 놓칠 수 있습니다.",
+      "bullets": [
+        "시행 후 63만 대 넘게 설치",
+        "25%만 줄여도 12만 가구 감소 추정"
+      ],
+      "source": "출처: The Guardian · 12월 7일"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "10cc 드러머\n**케빈 고들리** 별세",
+      "body": "영국 밴드 10cc의 드러머이자 싱어송라이터 케빈 고들리가 81세로 세상을 떠났어요. 히트곡 'I'm Not in Love' 특유의 겹겹이 쌓인 보컬 사운드를 만드는 데 큰 역할을 했습니다.",
+      "bullets": [
+        "폴리스·듀란듀란 뮤직비디오 연출",
+        "사인은 공개되지 않았어요"
+      ],
+      "source": "출처: The Guardian · 12월 7일"
+    }
+  ]
+}

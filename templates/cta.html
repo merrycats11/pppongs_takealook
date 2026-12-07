@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .slide { background: var(--main); color: #fff; align-items: center; text-align: center; }
+  .slide::before {
+    content: ""; position: absolute; bottom: -260px; left: 50%; transform: translateX(-50%);
+    width: 900px; height: 900px; border-radius: 50%; background: rgba(255,255,255,0.05);
+  }
+  .main {
+    flex: 1; width: 100%; min-height: 0;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    position: relative;
+  }
+  .icon {
+    width: 128px; height: 128px; border-radius: 32px; background: #fff;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 64px; flex: none;
+  }
+  .title {
+    font-size: 84px; font-weight: 800; line-height: 1.25; letter-spacing: -0.035em;
+    max-height: calc(84px * 1.25 * 3);  /* 최대 3줄 */
+    width: 100%;
+  }
+  .title .hl { color: var(--yellow); }
+  .body {
+    margin-top: 44px;
+    font-size: 38px; font-weight: 500; line-height: 1.55; letter-spacing: -0.02em;
+    color: rgba(255,255,255,0.82);
+    max-height: calc(38px * 1.55 * 3);  /* 최대 3줄 */
+    width: 100%;
+  }
+  .button {
+    margin-top: 72px;
+    background: #fff; color: var(--main);
+    font-size: 38px; font-weight: 800; letter-spacing: -0.02em;
+    padding: 30px 64px; border-radius: 999px;
+    white-space: nowrap; max-width: 100%;
+  }
+  .follow {
+    margin-top: 28px; font-size: 30px; font-weight: 600; color: rgba(255,255,255,0.75);
+    white-space: nowrap; max-width: 100%;
+  }
+  .footer { width: 100%; color: rgba(255,255,255,0.85); height: 84px; position: relative; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="main">
+      <div class="icon">
+        <!-- 저장(북마크) 아이콘 -->
+        <svg width="56" height="68" viewBox="0 0 56 68" fill="none">
+          <path d="M4 6a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v58L28 48 4 64V6z" fill="#166534"/>
+        </svg>
+      </div>
+      <h2 class="title" data-fit="title">{{title}}</h2>
+      <p class="body" data-fit="body">{{body}}</p>
+      <div class="button" data-fit="button">{{button}}</div>
+      <div class="follow" data-fit="follow">{{follow}}</div>
+    </div>
+    <div class="footer">
+      <span>{{brand}}</span>
+      <span>{{handle}}</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+@font-face {
+  font-family: "Pretendard";
+  src: url("../fonts/PretendardVariable.woff2") format("woff2-variations");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --main: #166534;        /* 초록 (메인) */
+  --main-dark: #14532D;
+  --main-tint: #DCFCE7;
+  --yellow: #FACC15;      /* 포인트 노랑 */
+  --yellow-soft: #FDE68A;
+  --orange: #EA580C;      /* 포인트 주황 */
+  --bg-light: #FBF8EF;    /* 따뜻한 아이보리 */
+  --ink: #0F172A;
+  --ink-sub: #475569;
+  --safe: 96px; /* 안전 여백: 모든 텍스트는 이 안쪽에만 위치 */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+}
+
+body {
+  font-family: "Pretendard", sans-serif;
+  color: var(--ink);
+  word-break: keep-all;          /* 한국어 어절 단위 줄바꿈 */
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+.slide {
+  position: relative;
+  width: 1080px;
+  height: 1350px;
+  padding: var(--safe);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 검수 대상 텍스트 박스: 박스를 넘는 내용은 잘리고, 스크립트가 넘침으로 판정 */
+[data-fit] { overflow: hidden; }
+
+.hl { color: var(--main); font-weight: inherit; }
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  flex: none;
+}

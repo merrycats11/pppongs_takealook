@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .slide { background: var(--main); color: #fff; }
+  .slide::before {            /* 장식: 우상단 원 */
+    content: ""; position: absolute; top: -220px; right: -220px;
+    width: 640px; height: 640px; border-radius: 50%;
+    background: rgba(250,204,21,0.14);
+  }
+  .slide::after {             /* 장식: 하단 라인 */
+    content: ""; position: absolute; left: var(--safe); right: var(--safe); bottom: 180px;
+    height: 2px; background: rgba(255,255,255,0.25);
+  }
+  .tag {
+    align-self: flex-start;
+    font-size: 30px; font-weight: 700;
+    padding: 14px 30px; border-radius: 999px;
+    background: var(--yellow); color: var(--main-dark);
+    max-width: 100%; white-space: nowrap;
+  }
+  .main { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+  .title {
+    font-size: 104px; font-weight: 800; line-height: 1.22; letter-spacing: -0.035em;
+    max-height: calc(104px * 1.22 * 4); /* 최대 4줄 */
+  }
+  .title .hl { color: var(--yellow); }
+  .subtitle {
+    margin-top: 48px;
+    font-size: 38px; font-weight: 500; line-height: 1.5; letter-spacing: -0.02em;
+    color: rgba(255,255,255,0.82);
+    max-height: calc(38px * 1.5 * 2);   /* 최대 2줄 */
+  }
+  .footer { color: rgba(255,255,255,0.85); height: 84px; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="tag" data-fit="tag">{{tag}}</div>
+    <div class="main">
+      <h1 class="title" data-fit="title">{{title}}</h1>
+      <p class="subtitle" data-fit="subtitle">{{subtitle}}</p>
+    </div>
+    <div class="footer">
+      <span>{{brand}}</span>
+      <span>{{handle}}</span>
+    </div>
+  </div>
+</body>
+</html>

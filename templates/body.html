@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .slide { background: var(--bg-light); }
+  .slide::before {           /* 상단 컬러 바 */
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 16px; background: var(--main);
+  }
+  .top { display: flex; justify-content: space-between; align-items: center; flex: none; }
+  .kicker {
+    font-size: 32px; font-weight: 700; color: var(--main);
+    padding: 12px 28px; border-radius: 12px; background: var(--main-tint);
+    white-space: nowrap; max-width: 70%;
+  }
+  .page { font-size: 30px; font-weight: 600; color: var(--ink-sub); letter-spacing: 0.04em; }
+  .page b { color: var(--main); font-weight: 800; }
+
+  .main { flex: 1; display: flex; flex-direction: column; min-height: 0; padding-top: 72px; }
+  .title {
+    font-size: 80px; font-weight: 800; line-height: 1.25; letter-spacing: -0.035em;
+    max-height: calc(80px * 1.25 * 3);  /* 최대 3줄 */
+    flex: none;
+  }
+  .title .hl { color: var(--orange); }
+  .divider { width: 88px; height: 8px; background: var(--yellow); margin: 56px 0 48px; flex: none; }
+  .body {
+    font-size: 38px; font-weight: 500; line-height: 1.6; letter-spacing: -0.02em; color: var(--ink-sub);
+    max-height: calc(38px * 1.6 * 5);   /* 최대 5줄 */
+    margin-bottom: 48px;                /* 불릿과 최소 간격 */
+    flex: none;
+  }
+  .bullets {
+    margin-top: auto;   /* 남는 공간을 위로 밀고 하단 정렬 */
+    list-style: none;
+    display: flex; flex-direction: column; gap: 20px;
+    min-height: 0;
+  }
+  .bullets li {
+    display: flex; align-items: flex-start; gap: 24px;
+    background: #fff; border-radius: 20px; padding: 30px 36px;
+    font-size: 34px; font-weight: 600; line-height: 1.4; letter-spacing: -0.02em;
+    box-shadow: 0 2px 0 rgba(22,101,52,0.08);
+  }
+  .bullets li::before {
+    content: ""; flex: none; width: 16px; height: 16px; margin-top: 15px;
+    border-radius: 50%; background: var(--orange);
+  }
+  .source {
+    margin-top: 24px; flex: none;
+    font-size: 26px; font-weight: 500; color: #64748B; white-space: nowrap;
+  }
+  .footer { color: var(--ink-sub); height: 84px; margin-top: 40px; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="top">
+      <span class="kicker" data-fit="kicker">{{kicker}}</span>
+      <span class="page"><b>{{page}}</b> / {{total}}</span>
+    </div>
+    <div class="main">
+      <h2 class="title" data-fit="title">{{title}}</h2>
+      <div class="divider"></div>
+      <p class="body" data-fit="body">{{body}}</p>
+      {{#bullets}}<ul class="bullets" data-fit="bullets">{{bullets}}</ul>{{/bullets}}
+      {{#source}}<p class="source" data-fit="source">{{source}}</p>{{/source}}
+    </div>
+    <div class="footer">
+      <span>{{brand}}</span>
+      <span>{{handle}}</span>
+    </div>
+  </div>
+</body>
+</html>
