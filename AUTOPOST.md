@@ -1,13 +1,21 @@
 # 자동 게시 절차 (예약 실행 때마다 이 순서대로)
 
 설정은 `autopost.config.json`, 지난 게시물은 `history.json`. 콘텐츠는 가디언 API(비상업용 개발자 키)만 사용.
+날짜·요일은 모두 한국 시간(Asia/Seoul) 기준. `<YYYY-MM-DD>` = 오늘 날짜.
+
+## 0. 준비
+- `npm install`, `playwright install`은 하지 않는다(Playwright·Chromium은 환경에 이미 있음, 글꼴은 `fonts/`에 있음).
+- 토큰·키는 클라우드 프록시가 자동으로 넣는다. 환경변수를 만들거나 토큰을 출력하지 않는다.
+- 커밋 작성자: `git -c user.name="merrycats11" -c user.email="merrycats11@users.noreply.github.com" commit ...`, 브랜치는 `main`.
+- **중복 방지:** `history.json`에 `date`(한국 시간 변환)가 오늘인 기록이 있으면 아무것도 하지 않고 끝낸다.
 
 ## 1. 뉴스 수집
 ```
 node fetch_news.js --out posts/<YYYY-MM-DD>-news/news.json
 ```
 가디언(The Guardian) 세계·경제·테크·과학·환경·연예 분야에서 많이 본 보도 기사 1건씩(48시간 이내).
-가져온 기사가 4건 미만이면 게시하지 않고 중단.
+가져온 기사가 4건 미만이면 게시하지 않고 중단. 4~6건이면 그 수만큼 카드를 만든다.
+`news.json`은 기사 본문이 들어 있어 커밋하지 않는다(.gitignore 처리됨).
 
 ## 2. 글 쓰기 → `posts/<YYYY-MM-DD>-news/slides.json`
 형식은 `posts/test-guardian/slides.json` 참고. `meta`는 config의 brand(빈 값)/handle. 마무리(cta) 장은 넣지 않음.
@@ -41,4 +49,8 @@ node publish.js posts/<폴더> --base-url <config.image_base_url에서 main 대�
 
 ## 실패했을 때
 게시하지 않고 멈춘다. 오류 내용을 마지막 메시지에 그대로 남긴다.
-같은 날 두 번 게시하지 않는다. 오늘 날짜 폴더가 `history.json`에 있으면 아무것도 하지 않는다.
+게시 단계에서 실패했다면 같은 실행 안에서 한 번만 다시 시도하고, 그래도 실패하면 멈춘다(중복 게시 방지).
+토큰 오류(OAuth, code 190)면 "인스타그램 토큰 만료 또는 무효 — 재발급 필요"라고 남긴다.
+
+## 끝나면
+마지막 메시지에 게시 링크와 분야별 기사 제목(한국어 요약 제목)을 남긴다.
