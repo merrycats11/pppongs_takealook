@@ -13,9 +13,9 @@ node fetch_news.js --out posts/<YYYY-MM-DD>-news/news.json
 형식은 `posts/test-guardian/slides.json` 참고. `meta`는 config의 brand(빈 값)/handle. 마무리(cta) 장은 넣지 않음.
 - **저작권:** 기사 문장을 번역해 옮기지 말고, `news.json`의 본문에서 **사실만 뽑아 직접 쓴 한국어**로 요약. 인용은 짧은 따옴표 한 구절까지.
 - **정확성:** 숫자·이름·날짜는 본문과 다시 대조. 본문에 없는 내용, 추측, 의견은 넣지 않음.
-- 표지(cover): tag "N월 N주 · 해외 뉴스", title "이번 주\n**해외 뉴스** N"(N=기사 수), subtitle 1문장.
+- 표지(cover): tag "M월 D일 (요일) · 해외 뉴스"(게시일, 한국 시간), title "오늘의\n**해외 뉴스** N"(N=기사 수), subtitle "분야 나열, 지금 해외에서 많이 읽히는 기사를 정리했어요." "이번 주" 같은 주 단위 표현은 쓰지 않음.
 - 본문(body) 분야당 1장: kicker = 분야명, title 2줄 이하(한 줄 11자 안팎, `**강조**` 1곳), body 2~3문장(110자 이하), bullets 2개(각 18자 이하), source "출처: The Guardian · M월 D일"(기사 발행일).
-- caption: 한 줄 소개 + 분야별 원문 링크 목록 + "※ The Guardian 기사를 바탕으로 직접 요약한 비상업적 개인 프로젝트입니다."
+- caption: 한 줄 소개("지금 해외에서 많이 읽히는 뉴스 N가지를 분야별로 정리했어요.") + 분야별 원문 링크 목록 + "※ The Guardian 기사를 바탕으로 직접 요약한 비상업적 개인 프로젝트입니다."
 - hashtags: 해외뉴스, 뉴스요약, 세계뉴스, 오늘의뉴스, 카드뉴스, 가디언, TheGuardian
 
 ## 3. 생성·검수
