@@ -27,14 +27,15 @@ node generate.js posts/<폴더>/slides.json --out posts/<폴더>
 - 통과하면 PNG를 전부 열어 눈으로 확인: 잘린 글자, 어색한 줄바꿈, 오타, 내용 오류.
 
 ## 4. 공개 주소에 올리기
+(raw.githubusercontent.com의 main 주소는 몇 분간 이전 이미지를 캐시할 수 있어, 항상 커밋 SHA 주소를 쓴다)
 `posts/<폴더>`를 커밋하고 `main`에 푸시한 뒤, 아래 시험 실행이 통과할 때까지 기다린다(최대 2분).
 ```
-node publish.js posts/<폴더> --base-url <config.image_base_url> --dry-run
+node publish.js posts/<폴더> --base-url <config.image_base_url에서 main 대신 방금 푸시한 커밋 SHA(git rev-parse HEAD)> --dry-run
 ```
 
 ## 5. 게시
 ```
-node publish.js posts/<폴더> --base-url <config.image_base_url>
+node publish.js posts/<폴더> --base-url <config.image_base_url에서 main 대신 방금 푸시한 커밋 SHA(git rev-parse HEAD)>
 ```
 성공하면 갱신된 `history.json`을 커밋·푸시한다.
 
