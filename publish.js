@@ -86,7 +86,8 @@ async function main() {
   if (!baseUrl) fail("--base-url (또는 IMAGE_BASE_URL) 이 필요합니다. 인스타그램은 공개 주소의 이미지만 가져갑니다.");
 
   const dir = path.resolve(postDir);
-  const { caption = "", hashtags = [], slides = [] } = JSON.parse(fs.readFileSync(path.join(dir, "slides.json"), "utf8"));
+  const { caption = "", hashtags: rawTags = [], slides = [] } = JSON.parse(fs.readFileSync(path.join(dir, "slides.json"), "utf8"));
+  const hashtags = [...new Set(rawTags.map((t) => String(t).replace(/^#/, "").replace(/\s+/g, "")).filter(Boolean))]; // 중복·공백 제거
   const jpgs = fs.readdirSync(path.join(dir, "jpg")).filter((f) => /^\d+\.jpg$/.test(f)).sort();
 
   // ---- 사전 점검 ----
