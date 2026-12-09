@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt\n2. 경제: theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack\n3. 테크: theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds\n4. 과학: theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai\n5. 환경: theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate\n6. 연예: theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "독일", "AfD", "극우",
+    "해그리브스랜스다운", "해킹", "개인정보유출",
+    "인스타그램", "알고리즘", "호주",
+    "왜소행성", "해왕성", "AI",
+    "대서양해류", "AMOC", "아이슬란드",
+    "트윈픽스", "데이비드린치", "비디오게임"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 10일 (목) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "독일 극우 AfD,\n**첫 주정부** 내각 구성",
+      "body": "독일 작센안할트주에서 1945년 이후 처음으로 극우 정치인이 주총리가 됐어요. AfD 소속 울리히 지그문트 주총리가 8명 전원 남성으로 채운 내각을 꾸렸습니다.",
+      "bullets": ["주 지부는 '극우 단체'로 분류", "난민 수용 중단 등 강경 공약"],
+      "source": "출처: The Guardian · 12월 9일",
+      "emoji": "🏛️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "영국 투자 플랫폼\n**고객 정보 해킹**",
+      "body": "영국 온라인 투자 플랫폼 해그리브스 랜스다운이 해킹을 당해 고객 이름, 생년월일, 국민보험번호, 계좌 잔액 정보 등이 유출됐어요. 회사는 고객 자산은 안전하다고 밝혔습니다.",
+      "bullets": ["고객 220만, 피해 규모 미상", "비밀번호·은행 정보는 무사"],
+      "source": "출처: The Guardian · 12월 9일",
+      "emoji": "🔐"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "인스타그램,\n**알고리즘 지키기** 나서",
+      "body": "호주는 2027년 말부터 SNS 이용자가 추천 알고리즘 대신 팔로우한 계정의 최신순 피드를 고를 수 있게 해요. 이에 인스타그램이 알고리즘의 장점을 알리는 팟캐스트를 시작했습니다.",
+      "bullets": ["'내 피드는 내 방식대로' 규칙", "메타, 법 통과 막는 데 실패"],
+      "source": "출처: The Guardian · 12월 9일",
+      "emoji": "📱"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "해왕성 너머\n**새 왜소행성** 발견",
+      "body": "해왕성 너머에서 지름 700~900km의 새 왜소행성 'Tess TNO-2'가 발견됐어요. 미국 MIT 연구진과, AI 도움을 받아 공개 관측 자료를 분석한 캐나다 대학원생이 각각 찾아냈습니다.",
+      "bullets": ["명왕성 지름의 약 3분의 1", "공인 왜소행성은 아직 5개"],
+      "source": "출처: The Guardian · 12월 9일",
+      "emoji": "🪐"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "대서양 해류 붕괴,\n**\"존망의 위협\"**",
+      "body": "아이슬란드 기후장관이 유럽을 따뜻하게 하는 대서양 해류(AMOC)가 멈추면 나라의 존립이 위협받는다며 각국에 대비를 촉구했어요. 멈추면 서유럽에 혹독한 겨울이 닥칠 수 있습니다.",
+      "bullets": ["아이슬란드, 국가안보 위협 지정", "수십 년 안에 임계점 넘을 수도"],
+      "source": "출처: The Guardian · 12월 9일",
+      "emoji": "🌊"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "'트윈 픽스'\n**비디오 게임**으로 나온다",
+      "body": "데이비드 린치의 컬트 드라마 '트윈 픽스'가 린치 유족 측과 함께 게임으로 만들어져요. 플레이어는 쿠퍼 요원이 돼 \"누가 로라 파머를 죽였나\"의 수수께끼를 풉니다.",
+      "bullets": ["등장인물 30명 넘게 나와요", "출시일은 아직 미정"],
+      "source": "출처: The Guardian · 12월 9일",
+      "emoji": "🎮"
+    }
+  ]
+}
