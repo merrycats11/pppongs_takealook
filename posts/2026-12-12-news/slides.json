@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan\n2. 경제: theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi\n3. 테크: theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution\n4. 과학: theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells\n5. 환경: theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function\n6. 연예: theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "펀치", "일본원숭이", "이치카와동물원",
+    "크리스마스", "영국마트", "가격경쟁",
+    "데이터센터", "일론머스크", "대기오염",
+    "습진", "건선", "피부과학",
+    "장작난로", "폐건강", "고체연료",
+    "해리포터", "HBO", "JK롤링"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 12일 (토) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "인형 품던 원숭이\n**펀치**, 하늘나라로",
+      "body": "어미에게 버림받은 뒤 오랑우탄 인형에 기대 자라 전 세계의 사랑을 받은 일본 이치카와 동물원의 새끼 원숭이 '펀치'가 한 살로 숨졌어요. 아픈 지 사흘 만이었습니다.",
+      "bullets": ["장 감염 진단 후 치료 받아", "정확한 사인은 조사 중"],
+      "source": "출처: The Guardian · 12월 11일",
+      "emoji": "🕊️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "영국 크리스마스 만찬\n**1인당 1파운드**",
+      "body": "영국 대형마트들의 가격 경쟁으로 칠면조와 채소를 갖춘 크리스마스 만찬이 1인당 1파운드 남짓까지 내려갔어요. 생산 원가보다 싸게 팔아 '바닥 치기 경쟁'이란 비판이 나옵니다.",
+      "bullets": ["알디, 8인분 8.25파운드", "채소 한 봉지 7~8펜스"],
+      "source": "출처: The Guardian · 12월 11일",
+      "emoji": "🦃"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "머스크 AI 데이터센터,\n**우주에서 보인 오염**",
+      "body": "일론 머스크 회사의 테네시주 AI 데이터센터에 전력을 대는 가스 터빈에서 나온 질소산화물 오염 띠가 위성에 포착됐어요. MIT 등 연구진이 8개월간 주거지로 번지는 모습을 추적했습니다.",
+      "bullets": ["터빈을 '이동식'으로 분류해 논란", "美 환경청, 올해 1월 위법 판단"],
+      "source": "출처: The Guardian · 12월 11일",
+      "emoji": "🏭"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "습진·건선이\n**같은 자리**에 도지는 이유",
+      "body": "영국 웰컴 생어 연구소가 피부 세포 370만 개를 분석해 정밀 지도를 만들었어요. 피부의 기름샘·땀샘에 숨은 면역세포가 약을 끊으면 다시 염증을 일으킨다는 걸 찾아냈습니다.",
+      "bullets": ["피부 미세환경 26곳 확인", "재발 막는 치료법 기대"],
+      "source": "출처: The Guardian · 12월 10일",
+      "emoji": "🔬"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "장작 난방하는 노인,\n**폐 기능 더 빨리 감소**",
+      "body": "영국 50세 이상 약 2만 명을 19년간 추적한 결과, 장작 같은 고체연료로 난방하는 사람은 폐 기능이 약 29% 더 빨리 떨어졌어요. 영국에서는 장작 난방이 꾸준히 늘고 있습니다.",
+      "bullets": ["고체연료 사용 11% → 17%", "흡연 영향의 절반 수준"],
+      "source": "출처: The Guardian · 12월 11일",
+      "emoji": "🪵"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "JK 롤링, 해리포터\n**드라마 시사회** 불참",
+      "body": "HBO 새 드라마 '해리포터'의 다음 주 런던 월드 프리미어에 원작자 JK 롤링이 참석하지 않아요. 트랜스젠더 관련 발언을 둘러싼 반발이 이어지는 가운데 나온 결정입니다.",
+      "bullets": ["첫 두 편 크리스마스 공개", "10년에 걸친 시즌제 드라마"],
+      "source": "출처: The Guardian · 12월 11일",
+      "emoji": "🎬"
+    }
+  ]
+}
