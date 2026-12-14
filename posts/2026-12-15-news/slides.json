@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil\n2. 경제: theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite\n3. 테크: theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services\n4. 과학: theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas\n5. 환경: theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds\n6. 연예: theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "브라질", "아마존", "원주민",
+    "울워스", "사이버공격", "호주",
+    "마이크로소프트", "애저", "인디고",
+    "위고비", "마운자로", "비만치료제",
+    "기후변화", "폭염", "호주기후",
+    "반지의제왕", "골룸", "앤디서키스"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 15일 (화) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "아마존 지킨 원주민\n지도자 **라오니** 별세",
+      "body": "브라질 카야포족 지도자 라오니 메투크티레가 세상을 떠났어요. 1989년 가수 스팅과 13개국을 돌며 아마존 파괴를 알리는 등 평생 원주민 땅과 숲을 지키는 데 앞장섰습니다.",
+      "bullets": ["룰라 대통령, 사흘간 공식 애도", "지난달 고향 원주민 보호구역 지정"],
+      "source": "출처: The Guardian · 12월 14일",
+      "emoji": "🌳"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "호주 울워스 해킹 여파,\n**동네 가게**로 몰려",
+      "body": "호주 최대 마트 울워스가 사이버 공격으로 온라인 주문과 육류 가공을 멈추자, 소비자들이 동네 과일가게와 독립 정육점으로 향하고 있어요. 공급망이 막혀 축산 농가의 피해도 커지고 있습니다.",
+      "bullets": ["울워스 시장 점유율 38%", "콜스, 배송 4배 가까이 늘려"],
+      "source": "출처: The Guardian · 12월 14일",
+      "emoji": "🛒"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "MS 클라우드 장애로\n**항공편 287편 결항**",
+      "body": "마이크로소프트 애저 클라우드 장애로 인도 최대 항공사 인디고가 287편을 결항했어요. 유럽에서도 워드·팀즈·아웃룩 등 MS 365 서비스가 네트워크 문제로 차질을 빚었습니다.",
+      "bullets": ["인디고 812편 지연", "MS, 유럽 장애 원인 조사 중"],
+      "source": "출처: The Guardian · 12월 14일",
+      "emoji": "✈️"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "비만 치료 주사,\n**연말에 끊지 마세요**",
+      "body": "위고비·마운자로 같은 GLP-1 비만 치료제를 쓰는 사람 일부가 크리스마스에 투약을 쉬려 해요. 전문가들은 끊으면 식욕이 돌아와 체중이 빠르게 늘 수 있다며 중단하지 말라고 조언합니다.",
+      "bullets": ["설문 응답자 18.5% \"쉬겠다\"", "중단 전 의료진과 상의 필요"],
+      "source": "출처: The Guardian · 12월 14일",
+      "emoji": "💉"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "호주 기온 기록 경신,\n**극한 폭염 일상화**",
+      "body": "호주 정부 기후 보고서에 따르면 1950년 이후 10년마다 직전 10년보다 더워졌고, 가장 더웠던 11개 해 중 10개가 2013년 이후였어요. 예전엔 드물던 극한 폭염일도 이제 흔해졌습니다.",
+      "bullets": ["1910년 이후 1.59도 상승", "이상 만조 2배 가까이 늘어"],
+      "source": "출처: The Guardian · 12월 14일",
+      "emoji": "🌡️"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "반지의 제왕 신작\n**골룸 사냥** 첫 예고편",
+      "body": "앤디 서키스가 감독하고 골룸 역으로 돌아오는 '반지의 제왕: 골룸 사냥'의 첫 예고편이 공개됐어요. 이언 매켈런, 일라이저 우드가 다시 나오고 케이트 윈즐릿이 새로 합류했습니다.",
+      "bullets": ["아라고른 역은 제이미 도넌", "2027년 12월 개봉 예정"],
+      "source": "출처: The Guardian · 12월 14일",
+      "emoji": "💍"
+    }
+  ]
+}
