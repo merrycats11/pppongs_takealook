@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government\n2. 경제: theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack\n3. 테크: theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show\n4. 과학: theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research\n5. 환경: theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa\n6. 연예: theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "이스라엘", "요르단강서안", "정착촌",
+    "울워스", "사이버공격", "호주",
+    "메타", "AI학습", "저작권",
+    "새예동물", "진화", "유전체",
+    "동물복지", "돼지", "영국",
+    "세바스찬스탠", "젤렌스키", "전기영화"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 17일 (목) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "이스라엘 새 정부,\n**정착촌 확장** 승인",
+      "body": "이스라엘이 점령지 요르단강 서안에 주택 3,028채 건설을 승인하고 불법 전초기지 3곳에 공식 지위를 줬어요. 아이젠코트 새 정부 들어 첫 정착촌 확장입니다.",
+      "bullets": ["정착촌은 국제법상 불법", "EU와 관계 개선 시도 직후"],
+      "source": "출처: The Guardian · 12월 16일",
+      "emoji": "🏗️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "해킹당한 호주 마트,\n**종이 시대로** 후퇴",
+      "body": "사이버 공격을 받은 호주 울워스 매장에서 일주일째 배송이 끊기고, 직원들이 가격표와 근무표를 손으로 쓰고 있어요. 한 직원은 \"암흑시대로 내던져진 것 같다\"고 말했습니다.",
+      "bullets": ["육류·과일 냉장고는 텅 비어", "단기 직원은 성수기 일감 잃어"],
+      "source": "출처: The Guardian · 12월 16일",
+      "emoji": "📝"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "메타, AI 학습 위해\n**종이책 잘라 스캔**",
+      "body": "메타가 AI 학습용으로 종이책 최대 2천만 권을 사서 책등을 잘라 스캔하는 계획을 세웠다는 내부 문서가 소송에서 공개됐어요. 해적판 대신 구매한 책은 공정이용이라는 판결 이후입니다.",
+      "bullets": ["작전명 '프로젝트 벨럼'", "123만 권 이미 스캔"],
+      "source": "출처: The Guardian · 12월 16일",
+      "emoji": "📚"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "5억 년 그대로인\n**바다 벌레**의 비밀",
+      "body": "바다 진흙 속에 사는 새예동물 두 종의 유전체를 처음 완전히 해독했어요. 약 5억2500만 년 전 유전체가 통째로 두 배가 됐지만, 이후 5억 년 동안 거의 변하지 않았습니다.",
+      "bullets": ["척추동물 조상도 같은 시기 복제", "생명의 계통수 다시 그리는 단서"],
+      "source": "출처: The Guardian · 12월 16일",
+      "emoji": "🪱"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "돼지 93% 가스 기절,\n**\"금지해야\"** 목소리",
+      "body": "영국 잉글랜드·웨일스에서 도축 전 이산화탄소로 기절시키는 돼지 비율이 93%까지 늘었어요. 과학자 등 100여 명이 고통이 크다며 금지를 요구하는 서한을 냈습니다.",
+      "bullets": ["2013년엔 50%를 조금 넘어", "대안은 아르곤 가스·전기 기절"],
+      "source": "출처: The Guardian · 12월 16일",
+      "emoji": "🐖"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "세바스찬 스탠,\n**젤렌스키** 연기한다",
+      "body": "세바스찬 스탠이 우크라이나 젤렌스키 대통령의 전기 영화에서 주연을 맡아요. 러시아 침공 초기를 중심으로, 코미디 배우에서 전시 지도자가 되기까지의 순간을 그립니다.",
+      "bullets": ["'아이, 토냐' 감독과 재회", "2년 전엔 트럼프 역 맡아"],
+      "source": "출처: The Guardian · 12월 16일",
+      "emoji": "🎥"
+    }
+  ]
+}
