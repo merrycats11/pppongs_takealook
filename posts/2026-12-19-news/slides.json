@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment\n2. 경제: theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses\n3. 테크: theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown\n4. 과학: theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes\n5. 환경: theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating\n6. 연예: theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "듄", "중국", "달라이라마",
+    "물류창고", "쉬인", "노동환경",
+    "구글딥마인드", "AI안전", "인공지능",
+    "강아지", "반려견", "동물행동",
+    "나이테", "숲", "광합성",
+    "엘튼존", "크리스마스캐럴", "영국차트"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 19일 (토) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "'듄 3' 중국 시사회,\n**달라이 라마** 발언에 취소",
+      "body": "영화 '듄: 파트 3'의 중국 첫 상영이 취소된 것으로 전해졌어요. 의상 디자이너가 주인공 의상이 달라이 라마의 옷에서 영감을 받았다고 말한 뒤, 중국 당국이 극장들에 통보했습니다.",
+      "bullets": ["31일 정식 개봉도 불투명", "웨이보에선 관련 논의 차단"],
+      "source": "출처: The Guardian · 12월 18일",
+      "emoji": "🎞️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "영국 속 중국 물류창고,\n**하루 12시간** 근무",
+      "body": "가디언 기자가 쉬인·틱톡샵 상품을 포장하는 영국의 중국계 물류창고에 위장 취업했어요. 최저임금에 하루 약 12시간, 주 6일 근무를 요구받는 고된 현장이었습니다.",
+      "bullets": ["축구장 5개 크기 창고", "중국식 '996' 근무 문화"],
+      "source": "출처: The Guardian · 12월 18일",
+      "emoji": "📦"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "구글 AI 연구자 사임,\n**\"AI 체르노빌\"** 경고",
+      "body": "구글 딥마인드에서 AI 내부 작동을 연구해 온 닐 난다가 회사를 떠나며, 업계가 너무 빨리 달려 안전장치가 따라가지 못한다고 경고했어요. 대형 사고가 날 수 있다며 속도 조절을 촉구했습니다.",
+      "bullets": ["AI 평가 비영리 기관으로 이직", "구글은 논평 거부"],
+      "source": "출처: The Guardian · 12월 18일",
+      "emoji": "⚠️"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "강아지 눈빛은\n**타고난 걸까, 배운 걸까**",
+      "body": "영국 포츠머스대 연구팀이 강아지들이 몇 살부터 애처로운 눈빛을 짓는지 연구해요. 타고나는 표정인지, 간식을 얻으려 배우는 표정인지 알아보려 리트리버 견주의 참여를 받고 있습니다.",
+      "bullets": ["눈썹 올리는 근육, 늑대엔 없어", "이 표정 지으면 입양도 빨라"],
+      "source": "출처: The Guardian · 12월 18일",
+      "emoji": "🐶"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "나이테가 알려준\n**숲의 반가운 변화**",
+      "body": "전 세계 144종 나무의 나이테를 분석한 결과, 1901~2014년 잎의 광합성이 25% 늘었어요. 늘어난 이산화탄소를 활용해 물도 더 효율적으로 쓰게 된 것으로 나타났습니다.",
+      "bullets": ["기후 모델이 과소평가했을 수도", "폭염·가뭄 피해는 여전"],
+      "source": "출처: The Guardian · 12월 18일",
+      "emoji": "🌲"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "엘튼 존 캐럴,\n**53년 만에** 1위",
+      "body": "엘튼 존의 'Step Into Christmas'가 발매 53년 만에 영국 싱글 차트 1위에 올랐어요. CMAT과 새로 녹음한 버전 덕분으로, 케이트 부시가 세운 최장 기간 1위 기록을 깼습니다.",
+      "bullets": ["1974년 최고 순위는 24위", "본인의 최고령 1위 기록도 경신"],
+      "source": "출처: The Guardian · 12월 18일",
+      "emoji": "🎄"
+    }
+  ]
+}
