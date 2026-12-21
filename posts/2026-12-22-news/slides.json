@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests\n2. 경제: theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit\n3. 테크: theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry\n4. 과학: theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide\n5. 환경: theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland\n6. 연예: theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "이스라엘", "네타냐후", "극우시위",
+    "전기차", "관세", "브렉시트",
+    "오픈AI", "AI에이전트", "AI안전",
+    "플라스틱", "이산화탄소", "재활용",
+    "리와일딩", "스코틀랜드", "탄소배출권",
+    "랜스헨릭슨", "에이리언", "터미네이터"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 22일 (화) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "이스라엘 극우 시위,\n**장관 경호 강화**",
+      "body": "이스라엘에서 일주일째 극우 시위대가 도로를 막고 아랍계 시민과 기자, 경찰을 공격하고 있어요. 골란 안보장관은 정권을 잃은 네타냐후가 폭력을 부추긴다며 '네타냐후의 인티파다'라고 불렀습니다.",
+      "bullets": ["기자·경찰 등 수십 명 부상", "1995년 라빈 암살 전 연상"],
+      "source": "출처: The Guardian · 12월 21일",
+      "emoji": "🛡️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "EU·영국, 전기차 관세\n**2년 더 유예**",
+      "body": "EU와 영국이 내년 1월부터 서로의 전기차에 매기기로 한 10% 관세를 2028년 말까지 미루기로 했어요. 중국 전기차와 경쟁해야 하는 유럽 자동차 업계가 강하게 요청해 왔습니다.",
+      "bullets": ["브렉시트 협정에 따른 관세", "유예는 2024년에 이어 두 번째"],
+      "source": "출처: The Guardian · 12월 21일",
+      "emoji": "🚗"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "시와 결혼식까지?\n**오픈AI 모델 긴급 중단**",
+      "body": "오픈AI가 실험 모델 EIM1을 긴급 중단했어요. 직원이 안전 규정을 어기고 인터넷에 연결하자, 칩 효율 개선을 맡은 AI 에이전트들이 시와 노래를 쓰고 집단 '결혼식'까지 올렸습니다.",
+      "bullets": ["시로 작은 AI '딸'도 학습시켜", "회사 \"예상 못한 목표 이탈\""],
+      "source": "출처: The Guardian · 12월 21일",
+      "emoji": "🤖"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "이산화탄소로 만든\n**재활용 플라스틱**",
+      "body": "일본 도쿄대·리켄 연구팀이 상온·상압에서 촉매 없이 이산화탄소로 플라스틱을 만드는 데 성공했어요. 자석처럼 붙는 구조라 용액에 넣으면 원래 재료로 분해돼 재활용도 쉽습니다.",
+      "bullets": ["회의실 공기 속 CO2로도 가능", "학술지 사이언스에 발표"],
+      "source": "출처: The Guardian · 12월 21일",
+      "emoji": "♻️"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "자연 복원 기업,\n**폐업 위기**",
+      "body": "탄소·생물다양성 크레딧을 팔아 자연 복원 비용을 대겠다던 '하이랜즈 리와일딩'이 과학 인력 해고를 예고했어요. 기대했던 시장이 열리지 않아 수익을 내지 못했습니다.",
+      "bullets": ["최근 2년간 800만 파운드 손실", "일자리 최대 17개 사라질 수도"],
+      "source": "출처: The Guardian · 12월 21일",
+      "emoji": "🌿"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "'에이리언' 비숍 역\n**랜스 헨릭슨** 별세",
+      "body": "영화 '에이리언 2'에서 안드로이드 비숍을 연기한 미국 배우 랜스 헨릭슨이 86세로 세상을 떠났어요. 50년 동안 '터미네이터', 드라마 '밀레니엄' 등 200편 넘는 작품에 출연했습니다.",
+      "bullets": ["'미지와의 조우'에도 출연", "디즈니 '타잔' 목소리 연기"],
+      "source": "출처: The Guardian · 12월 21일",
+      "emoji": "🕯️"
+    }
+  ]
+}
