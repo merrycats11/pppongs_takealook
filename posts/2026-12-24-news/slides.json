@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit\n2. 경제: theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail\n3. 테크: theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market\n4. 과학: theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use\n5. 환경: theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods\n6. 연예: theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "우크라이나", "러시아", "성탄휴전",
+    "홈바겐스", "영국유통", "배당",
+    "엔비디아", "GPU", "AI칩",
+    "스타링크", "스페이스X", "위성인터넷",
+    "엘니뇨", "볼리비아", "홍수",
+    "클린트이스트우드", "할리우드", "영화감독"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 24일 (목) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "성탄 휴전 직전,\n**러시아 대규모 공습**",
+      "body": "성탄 휴전을 몇 시간 앞두고 러시아가 미사일과 드론으로 우크라이나를 공격해 최소 19명이 숨졌어요. 키이우 중심부가 정전되고 캐나다 대사관 직원 건물도 피해를 입었습니다.",
+      "bullets": ["미사일 76발·드론 240여 대", "휴전은 연초까지 세 차례 예정"],
+      "source": "출처: The Guardian · 12월 23일",
+      "emoji": "🕊️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "영국 할인점 홈바겐스,\n**배당만 5800만 파운드**",
+      "body": "경쟁 할인점들이 고전하는 사이 성장한 영국 할인점 홈바겐스가 약 5800만 파운드를 배당했어요. 대부분 지분 90% 이상을 가진 창업자 톰 모리스에게 돌아갑니다.",
+      "bullets": ["매출 49억 파운드, 8% 증가", "매장 652곳 → 최대 1000곳"],
+      "source": "출처: The Guardian · 12월 23일",
+      "emoji": "🏬"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "엔비디아 주문 취소에\n**중고 AI 칩 쏟아져**",
+      "body": "미국이 엔비디아 칩의 중국 수출 통제를 강화하면서 주문이 대거 취소됐고, 중고 AI 칩(GPU) 시장에 물량이 넘치고 있어요. 칩을 담보로 한 대출이 많아 금융 위험도 거론됩니다.",
+      "bullets": ["중개 시장은 '무법지대'", "가짜 판매자도 기승"],
+      "source": "출처: The Guardian · 12월 23일",
+      "emoji": "💾"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "스페이스X, 우크라이나\n**스타링크 속도 제한**",
+      "body": "스페이스X가 지난 10월 우크라이나의 스타링크 위성 인터넷 속도를 제한했다고 밝혔어요. 허가되지 않은 드론 작전에 쓰였다는 이유로, 시속 128km 이상으로 움직이면 쓸 수 없게 했습니다.",
+      "bullets": ["우크라이나 통제 지역은 해제", "러시아 점령지는 제한 유지"],
+      "source": "출처: The Guardian · 12월 23일",
+      "emoji": "🛰️"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "강력한 엘니뇨,\n**남미 홍수 피해**",
+      "body": "수십 년 만에 가장 강한 엘니뇨로 남미에 폭우가 이어지고 있어요. 볼리비아 금광에선 갑작스러운 홍수로 광부 36명이 갇혀 2명이 숨졌고, 파라과이는 기후 재난을 선포했습니다.",
+      "bullets": ["군·구조대 180명 투입", "파라과이 수만 가구 대피"],
+      "source": "출처: The Guardian · 12월 23일",
+      "emoji": "🌧️"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "할리우드 거장\n**클린트 이스트우드** 별세",
+      "body": "서부극과 '더티 해리'의 스타이자 아카데미 수상 감독인 클린트 이스트우드가 96세로 세상을 떠났어요. 80년 넘게 배우와 감독으로 활동하며 미국 영화의 한 시대를 이끌었습니다.",
+      "bullets": ["'용서받지 못한 자' 감독상", "'밀리언 달러 베이비'도 수상"],
+      "source": "출처: The Guardian · 12월 23일",
+      "emoji": "🎬"
+    }
+  ]
+}
