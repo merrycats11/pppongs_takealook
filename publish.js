@@ -142,7 +142,18 @@ async function main() {
   });
   await waitFinished(carousel.id, "캐러셀");
 
-  const { id: mediaId } = await api("POST", `${igId}/media_publish`, { creation_id: carousel.id });
+  // 상태가 FINISHED여도 잠시 "not ready"가 나는 경우가 있어, 그 오류에 한해 잠깐 기다렸다 다시 시도 (게시 전 단계라 중복 게시 위험 없음)
+  let mediaId;
+  for (let i = 1; ; i++) {
+    try {
+      ({ id: mediaId } = await api("POST", `${igId}/media_publish`, { creation_id: carousel.id }));
+      break;
+    } catch (e) {
+      if (i >= 6 || !/not ready|not available/i.test(e.message)) throw e;
+      console.log(`  아직 게시 준비 중 — 15초 후 다시 시도 (${i}/5)`);
+      await sleep(15000);
+    }
+  }
   const { permalink } = await api("GET", mediaId, { fields: "permalink" }).catch(() => ({}));
   console.log(`\n✅ 게시 완료: ${permalink || mediaId}`);
 
