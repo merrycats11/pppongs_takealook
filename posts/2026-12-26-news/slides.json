@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations\n2. 경제: theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama\n3. 테크: theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked\n4. 과학: theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report\n5. 환경: theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe\n6. 연예: theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "우크라이나", "러시아", "성탄휴전",
+    "울워스", "크리스마스", "호주",
+    "개인정보유출", "해킹", "사이버보안",
+    "환경호르몬", "유엔", "WHO",
+    "꿀벌", "이탈리아", "생태계",
+    "왬", "라스트크리스마스", "조지마이클"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 26일 (토) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "러·우 성탄 휴전,\n**큰 공습 없이** 종료",
+      "body": "러시아와 우크라이나의 48시간 성탄 휴전이 대규모 공습 없이 끝났어요. 다만 양측 모두 상대가 휴전을 어겼다고 주장했고, 러시아는 휴전 연장 요청을 거절했습니다.",
+      "bullets": ["휴전 끝나자 키이우에 폭발음", "남은 휴전은 두 차례"],
+      "source": "출처: The Guardian · 12월 25일",
+      "emoji": "🕊️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "해킹 여파 호주 마트,\n**커스터드 60리터** 떨이",
+      "body": "사이버 공격으로 물류 시스템이 꼬인 호주 울워스 매장에 특정 상품이 쏟아지고 다른 상품은 빠지는 일이 이어졌어요. 남는 수박·브로콜리·커스터드는 손글씨 특가로 팔리고 있습니다.",
+      "bullets": ["\"고수 페이스트 40년 치\" 입고", "일부 채소 1kg에 1달러"],
+      "source": "출처: The Guardian · 12월 24일",
+      "emoji": "🍉"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "구직 지원 기관 해킹,\n**의료 정보**까지 유출",
+      "body": "호주 정부 위탁 구직 지원 기관 매치웍스가 해킹을 당했어요. 구직자의 이름, 생년월일, 신분증 정보에 의료 정보까지 유출됐고, 해커들은 파일 7,085개를 빼냈다고 주장합니다.",
+      "bullets": ["장애·노숙 여부 정보도 주장", "피해 규모는 아직 미공개"],
+      "source": "출처: The Guardian · 12월 24일",
+      "emoji": "🔓"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "UN \"환경호르몬\n**생산 줄여야**\"",
+      "body": "UN 환경계획과 WHO가 호르몬을 교란하는 화학물질이 불임, 암, 아이들의 뇌 발달 문제와 관련 있다는 보고서를 냈어요. 포장재·화장품·장난감 등 일상 곳곳에 쓰이고 있습니다.",
+      "bullets": ["태아 때부터 노출 가능", "합성 화학물질 대부분 미검사"],
+      "source": "출처: The Guardian · 12월 24일",
+      "emoji": "🧪"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "꿀벌에게도 권리를,\n**이탈리아 마을** 첫 시도",
+      "body": "이탈리아 남부 작은 마을 산탄젤로 리모사노가 꿀벌을 감정 있는 존재로 인정하고 권리를 주는 조례 통과를 앞두고 있어요. 통과되면 유럽 지자체 중 처음입니다.",
+      "bullets": ["페루에서 시작된 운동", "유럽 야생벌 10%가 멸종 위기"],
+      "source": "출처: The Guardian · 12월 25일",
+      "emoji": "🐝"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "'라스트 크리스마스'\n**세 번째** 성탄 1위",
+      "body": "왬!의 '라스트 크리스마스'가 영국 크리스마스 차트 1위에 올랐어요. 같은 녹음으로 세 번 성탄 1위를 한 건 처음이고, 마침 조지 마이클이 세상을 떠난 지 10년 되는 날이었습니다.",
+      "bullets": ["퀸의 2회 기록 넘어서", "누적 스트리밍 6억 6천만 회"],
+      "source": "출처: The Guardian · 12월 25일",
+      "emoji": "🎄"
+    }
+  ]
+}
