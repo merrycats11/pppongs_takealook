@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike\n2. 경제: theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham\n3. 테크: theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype\n4. 과학: theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists\n5. 환경: theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs\n6. 연예: theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "쿠바", "미국", "트럼프",
+    "런던", "OECD", "집값",
+    "비트코인", "암호화폐", "가상자산",
+    "GLP1", "노화", "비만치료제",
+    "청년일자리", "기후", "자연복원",
+    "빙크로스비", "화이트크리스마스", "빌보드"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 29일 (화) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "미국, 쿠바 공습\n**국제사회 규탄**",
+      "body": "미국이 쿠바의 드론·미사일 시설을 없앤다며 전투기로 쿠바를 공습했어요. 트럼프 대통령은 추가 공격도 배제하지 않았고, 유엔 사무총장은 국제법 위반이라고 비판했습니다.",
+      "bullets": ["피그스만 사건 이후 최대 충돌", "쿠바, 남은 외교 관계 단절"],
+      "source": "출처: The Guardian · 12월 28일",
+      "emoji": "🚨"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "런던 떠나는 사람들,\n**수도 중 최대 유출**",
+      "body": "OECD에 따르면 2006~2025년 런던에서 영국 다른 지역으로 빠져나간 인구가 순 180만 명으로, 선진국 수도 중 가장 많았어요. 소득보다 집값이 훨씬 빠르게 오른 탓입니다.",
+      "bullets": ["주거비는 평균보다 52% 높아", "잉글랜드 남서부로 가장 많이 이동"],
+      "source": "출처: The Guardian · 12월 28일",
+      "emoji": "🏙️"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "비트코인,\n**1년 새 반토막**",
+      "body": "비트코인이 2026년 한 해 동안 달러 기준으로 가치의 절반 가까이를 잃으며 2년 연속 하락했어요. 고금리에 AI·양자컴퓨터가 암호를 뚫을 수 있다는 우려까지 겹쳤습니다.",
+      "bullets": ["고점 대비 60% 넘게 하락", "현재 약 4만8천 달러"],
+      "source": "출처: The Guardian · 12월 28일",
+      "emoji": "📉"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "비만 치료제,\n**노화도 늦출까**",
+      "body": "위고비·마운자로 같은 GLP-1 비만 치료제가 노화 자체를 늦출 수 있다는 연구가 잇따르고 있어요. 동물 실험에선 체중 감소와 별개로 수명을 늘리는 효과가 확인됐습니다.",
+      "bullets": ["사람 대상 연구는 아직 초기", "DNA 노화 지표 둔화 보고도"],
+      "source": "출처: The Guardian · 12월 28일",
+      "emoji": "⏳"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "기후·자연 지키며\n**청년 일자리** 만들자",
+      "body": "영국에서 학업도 일도 하지 않는 청년이 100만 명에 이르자, 자연 복원·기후 대응 일자리를 주는 '국가 기후·자연 봉사단'을 만들자는 목소리가 커지고 있어요.",
+      "bullets": ["의원 40여 명 설명회 참석", "AI가 대체하기 힘든 일자리"],
+      "source": "출처: The Guardian · 12월 28일",
+      "emoji": "🌱"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "빙 크로스비,\n**69년 만에** 앨범 1위",
+      "body": "'화이트 크리스마스'로 유명한 빙 크로스비의 캐럴 모음 앨범이 미국 앨범 차트 1위에 올랐어요. 1958년 이후 약 69년 만으로, 1위 사이 간격 최장 기록입니다.",
+      "bullets": ["1977년 세상을 떠난 가수", "캐럴 28곡 담은 모음집"],
+      "source": "출처: The Guardian · 12월 28일",
+      "emoji": "🎶"
+    }
+  ]
+}
