@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor\n2. 경제: theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video\n3. 테크: theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments\n4. 과학: theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers\n5. 환경: theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific\n6. 연예: theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "동물학대", "반려견", "영국",
+    "구찌", "케링", "명품",
+    "메타", "알렉산더왕", "AI",
+    "비만치료제", "위고비", "가짜약",
+    "엘니뇨", "기후위기", "지구온난화",
+    "세스로건", "조이스캐럴오츠", "디인바이트"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 12월 31일 (목) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "개 84마리 방치,\n**평생 사육 금지**",
+      "body": "영국 요크셔의 한 가족이 집 안에 개 84마리를 오물 속에 방치한 혐의로 평생 동물 사육 금지와 집행유예 등을 선고받았어요. 구조 당시 경찰이 구토할 만큼 상태가 심각했습니다.",
+      "bullets": ["대부분 저체중에 상처투성이", "개들은 새 가정 입양 진행"],
+      "source": "출처: The Guardian · 12월 30일",
+      "emoji": "🐾"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "구찌 모회사 CEO,\n**VIP 고객 비하** 파문",
+      "body": "구찌 모회사 케링의 루카 데 메오 CEO가 사내 행사에서 큰손 고객을 '미친 사람들', '소처럼 짜낸다'고 표현한 영상이 유출됐어요. 케링 주가는 4% 떨어졌고, 그는 영상으로 사과했습니다.",
+      "bullets": ["구찌는 그룹 매출의 약 40%", "3분기 구찌 매출 6% 감소"],
+      "source": "출처: The Guardian · 12월 30일",
+      "emoji": "👜"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "메타 AI 책임자,\n**막말 발언** 사과",
+      "body": "메타의 AI 총괄 알렉산더 왕이 비공개 행사에서 AI가 인간보다 우월하다며 사람들을 비하하는 표현을 쓴 녹음이 공개돼 사과했어요. 그는 도발적인 질문에 답하다 나온 말이라고 해명했습니다.",
+      "bullets": ["\"AI가 사회를 공동화할 수도\"", "저커버그 낙관론과 대비"],
+      "source": "출처: The Guardian · 12월 30일",
+      "emoji": "🎙️"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "온라인 비만약,\n**\"목숨 걸고 사는 셈\"**",
+      "body": "새해 다이어트를 앞두고 영국 전문가들이 SNS나 무허가 사이트에서 비만 치료제를 사지 말라고 경고했어요. 가짜이거나 오염됐거나 용량이 잘못된 제품일 수 있습니다.",
+      "bullets": ["처방과 모니터링 꼭 필요", "결제 정보 노출 사기 위험도"],
+      "source": "출처: The Guardian · 12월 30일",
+      "emoji": "💊"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "역대급 엘니뇨,\n**지구 기온 다시 2도↑**",
+      "body": "기록적인 엘니뇨로 지구 기온이 산업화 이전보다 다시 2도 넘게 올라갔어요. 태평양 동쪽엔 홍수와 산사태가, 서쪽엔 가뭄이 이어지며 피해가 커지고 있습니다.",
+      "bullets": ["에콰도르 108명 이상 사망", "필리핀 100만 명 넘게 피해"],
+      "source": "출처: The Guardian · 12월 30일",
+      "emoji": "🌡️"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "조이스 캐럴 오츠,\n**세스 로건 어머니**께 사과",
+      "body": "미국 소설가 조이스 캐럴 오츠가 영화 '디 인바이트' 속 세스 로건의 외모를 비하하는 글을 SNS에 올렸다가 반발을 샀어요. 항의 댓글을 단 로건의 어머니에게 결국 사과했습니다.",
+      "bullets": ["원래 게시물은 삭제", "\"연기일 뿐\"이라고 해명"],
+      "source": "출처: The Guardian · 12월 30일",
+      "emoji": "💬"
+    }
+  ]
+}
