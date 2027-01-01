@@ -1,0 +1,73 @@
+{
+  "meta": { "brand": "", "handle": "@pppong_s_takealook" },
+  "caption": "지금 해외에서 많이 읽히는 뉴스 6가지를 분야별로 정리했어요 📝\n세계 · 경제 · 테크 · 과학 · 환경 · 연예\n\n📰 원문 (The Guardian)\n1. 세계: theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine\n2. 경제: theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy\n3. 테크: theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact\n4. 과학: theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night\n5. 환경: theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff\n6. 연예: theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver\n\n※ The Guardian 기사를 바탕으로 직접 요약한 내용입니다.",
+  "hashtags": ["해외뉴스", "뉴스요약", "세계뉴스", "오늘의뉴스", "카드뉴스", "가디언", "TheGuardian", "Global", "News",
+    "우크라이나", "러시아", "신년휴전",
+    "2027경제전망", "세계경제", "월가",
+    "중국", "AI규제", "AI안전",
+    "사분의자리유성우", "유성우", "별보기",
+    "소형모듈원전", "SMR", "웨일스",
+    "키퍼서덜랜드", "24", "할리우드"],
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "📰 1월 2일 (토) · 해외 뉴스",
+      "title": "오늘의\n**해외 뉴스** 6",
+      "subtitle": "세계·경제·테크·과학·환경·연예, 지금 해외에서 많이 읽히는 기사를 정리했어요."
+    },
+    {
+      "type": "body",
+      "kicker": "세계",
+      "title": "신년 휴전 중에도\n**6명 사망**",
+      "body": "우크라이나는 러시아가 신년 휴전을 어기고 드론과 포격으로 6명을 숨지게 했다고 밝혔어요. 러시아도 우크라이나가 휴전을 위반했다고 맞섰지만, 장거리 공습은 없었습니다.",
+      "bullets": ["키이우엔 새해 전날 전기 복구", "세 번째 휴전은 1월 6~8일"],
+      "source": "출처: The Guardian · 1월 1일",
+      "emoji": "🕊️"
+    },
+    {
+      "type": "body",
+      "kicker": "경제",
+      "title": "2027년 경제,\n**연착륙? 경착륙?**",
+      "body": "런던·월가 전문가 다수는 올해 세계 경제가 2026년보다는 느리지만 꾸준히 성장할 거라고 봐요. 다만 트럼프 정부의 돌발 행동과 AI 투자 거품 논란이 큰 변수로 꼽힙니다.",
+      "bullets": ["골드만, 美 성장률 2%로 하향", "호르무즈 해협 같은 돌발 변수"],
+      "source": "출처: The Guardian · 1월 1일",
+      "emoji": "📊"
+    },
+    {
+      "type": "body",
+      "kicker": "테크",
+      "title": "중국, 통제 벗어난 AI\n**강제 폐기법** 추진",
+      "body": "중국이 통제를 벗어나거나 인명 피해를 낸 AI 모델을 정부가 중단·폐기할 수 있는 81개 조항의 AI 법 초안을 공개했어요. 미·중 AI 안전 협력의 계기가 될 거란 기대가 나옵니다.",
+      "bullets": ["독립 기관 사전 검증은 빠져", "기업 자체 평가에 의존"],
+      "source": "출처: The Guardian · 1월 1일",
+      "emoji": "🤖"
+    },
+    {
+      "type": "body",
+      "kicker": "과학",
+      "title": "새해 첫 우주쇼,\n**사분의자리 유성우**",
+      "body": "사분의자리 유성우가 영국 기준 일요일 밤~월요일 새벽에 절정을 맞아요. 시간당 최대 120개의 유성이 떨어질 수 있고, 절정이 몇 시간뿐이라 놓치기 쉬운 '숨은 보석'으로 불립니다.",
+      "bullets": ["북반구에서 가장 잘 보여", "어두운 곳서 눈 20분 적응"],
+      "source": "출처: The Guardian · 1월 1일",
+      "emoji": "☄️"
+    },
+    {
+      "type": "body",
+      "kicker": "환경",
+      "title": "웨일스 소형 원전,\n**중앙정부 승인 없이?**",
+      "body": "영국 웨일스에 미국 기업이 추진하는 소형 모듈 원전이 중앙정부 승인 없이 지어질 수 있어요. 일정 규모 이하 발전소는 웨일스 정부가 허가하는 법 때문인데, 안전 우려도 나옵니다.",
+      "bullets": ["20MW 원자로 4기 계획", "홍수 위험 지역·학교 인접"],
+      "source": "출처: The Guardian · 1월 1일",
+      "emoji": "⚛️"
+    },
+    {
+      "type": "body",
+      "kicker": "연예",
+      "title": "'24' 키퍼 서덜랜드,\n**폭행 혐의** 기소",
+      "body": "미드 '24'의 배우 키퍼 서덜랜드가 지난해 1월 LA에서 차량 공유 기사를 폭행한 혐의 등 경범죄 3건으로 기소됐어요. 그는 정당방위였다며 혐의를 부인하고 있습니다.",
+      "bullets": ["유죄 시 최대 18개월 구금", "1월 27일 기소인부 절차"],
+      "source": "출처: The Guardian · 1월 1일",
+      "emoji": "⚖️"
+    }
+  ]
+}
